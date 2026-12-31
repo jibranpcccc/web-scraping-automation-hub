@@ -4,10 +4,17 @@
     <title>Web Scraping &amp; Headless Automation Hub</title>
     <link>https://jibranpcccc.github.io/web-scraping-automation-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:43:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:57:18 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/web-scraping-automation-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: r/golang Backend Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/golang/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/web-scraping-automation-hub/#web-scraping-headless-automation-hub-reddit-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:18 GMT</pubDate>
+      <description>Newly verified community added to Web Scraping &amp; Headless Automation Hub: Community for Go programmers covering microservices, concurrency patterns, standard library best practices, and tooling.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Web Developers Network (Telegram)</title>
       <link>https://t.me/webdev_hub</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/web-scraping-automation-hub/#web-scraping-headless-automation-hub-telegram-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/web-scraping-automation-hub/#web-scraping-headless-automation-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:26:46 GMT</pubDate>
       <description>Newly verified community added to Web Scraping &amp; Headless Automation Hub: Discussions on Markdown vaults, Zettelkasten methods, Dataview queries, graph theory, and local-first notes.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/web-scraping-automation-hub/#web-scraping-automation-hub-forum-20260930-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:05:58 GMT</pubDate>
-      <description>Newly verified community added to Web Scraping &amp; Headless Automation Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
 </rss>
