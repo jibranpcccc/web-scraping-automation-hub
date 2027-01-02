@@ -1,5 +1,24 @@
 [
   {
+    "id": "web-scraping-headless-automation-hub-discord-26",
+    "title": "Go Language Official Discord",
+    "platform": "Discord",
+    "category": "Backend Engineering",
+    "memberCount": "65,000+ members",
+    "description": "Real-time Go developers server offering technical support, library showcase, and distributed systems discussions.",
+    "joinUrl": "https://discord.gg/golang",
+    "tags": [
+      "golang",
+      "discord",
+      "backend",
+      "microservices"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "web-scraping-headless-automation-hub-reddit-25",
     "title": "r/golang Backend Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -739,24 +758,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-14"
-  },
-  {
-    "id": "web-scraping-headless-automation-hub-discord-26",
-    "title": "Go Language Official Discord",
-    "platform": "Discord",
-    "category": "Backend Engineering",
-    "memberCount": "65,000+ members",
-    "description": "Real-time Go developers server offering technical support, library showcase, and distributed systems discussions.",
-    "joinUrl": "https://discord.gg/golang",
-    "tags": [
-      "golang",
-      "discord",
-      "backend",
-      "microservices"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "web-scraping-headless-automation-hub-reddit-27",
